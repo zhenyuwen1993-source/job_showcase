@@ -1,0 +1,27 @@
+# Never commit secrets
+*.key
+*.pem
+*.env
+.env.*
+credentials.json
+*sessions*
+*session_token*
+*api_key*
+*secret*
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local notes / scratch
+DRAFT_*
+SCRATCH_*
+NOTES_local.md
+
+# Generated diagrams that include local data
+DIAGRAMS/local_*
