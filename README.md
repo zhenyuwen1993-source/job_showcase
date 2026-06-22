@@ -4,6 +4,8 @@
 > This portfolio documents **architecture, methodology, and accumulated lessons** — not source code.
 > The patterns are intentionally generalized so they transfer across domains.
 
+> 🌐 **Web version**: a single-page presentation of this methodology lives in [`docs/`](./docs/) — open `docs/index.html` locally, or enable GitHub Pages (Settings → Pages → Branch: `main`, Folder: `/docs`) to publish it.
+
 ---
 
 ## What this is

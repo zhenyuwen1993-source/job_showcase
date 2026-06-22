@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent System Engineering — Methodology & Patterns</title>
+  <meta name="description" content="Production patterns and methodology for building multi-agent systems: architecture, memory & context engineering, knowledge base as code, tool orchestration, feedback loops, automation pipelines, and results." />
+  <meta property="og:title" content="Agent System Engineering — A Methodology" />
+  <meta property="og:description" content="How I build production multi-agent systems: the patterns, the trade-offs, and the honest numbers." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">Agent System Engineering<span class="dot">.</span></div>
+      <nav class="nav-links">
+        <a href="#beliefs-sec">Principles</a>
+        <a href="#chapters-sec">Chapters</a>
+        <a href="#diagrams-sec">Diagrams</a>
+        <a href="#results-sec">Results</a>
+      </nav>
+      <a class="nav-cta" href="https://github.com/zhenyuwen1993-source/job_showcase" target="_blank" rel="noopener">Source ↗</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <div class="wrap">
+    <section class="hero" style="border-top:none">
+      <span class="eyebrow">Methodology · not source code</span>
+      <h1>How I build <span class="grad">production multi-agent systems</span> that don't repeat their mistakes.</h1>
+      <p class="lede">
+        A working set of production agents for a high-traffic fintech wallet domain — real-time incident
+        response, end-to-end test pipelines, cross-source knowledge mining, and living documentation.
+        This is the architecture, the methodology, and the accumulated lessons, generalized so they transfer.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#chapters-sec">Read the 8 chapters ↓</a>
+        <a class="btn btn-ghost" href="#results-sec">Jump to results</a>
+      </div>
+
+      <div class="scale" id="scale"></div>
+    </section>
+  </div>
+
+  <!-- BELIEFS -->
+  <div class="wrap">
+    <section id="beliefs-sec">
+      <div class="section-head">
+        <div class="section-kicker">What I believe about agent systems</div>
+        <h2>Eight convictions, earned the hard way.</h2>
+        <p>The short version of a year of building. Each one cost something to learn.</p>
+      </div>
+      <div class="beliefs" id="beliefs"></div>
+    </section>
+  </div>
+
+  <!-- CHAPTERS -->
+  <div class="wrap">
+    <section id="chapters-sec">
+      <div class="section-head">
+        <div class="section-kicker">The portfolio</div>
+        <h2>Eight chapters, one system.</h2>
+        <p>Each follows the same shape: the problem, the pattern that works, the trade-offs, and what generalizes. Click any card to expand the key lessons; links open the full write-ups.</p>
+      </div>
+      <div class="chapters" id="chapters"></div>
+    </section>
+  </div>
+
+  <!-- DIAGRAMS -->
+  <div class="wrap">
+    <section id="diagrams-sec">
+      <div class="section-head">
+        <div class="section-kicker">The system at a glance</div>
+        <h2>Three diagrams that hold the whole approach.</h2>
+        <p>Routing, the feedback loop, and layered context with lazy tools. If the interactive render fails offline, the source is shown beneath each.</p>
+      </div>
+      <div id="diagrams"></div>
+    </section>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="wrap">
+    <section id="results-sec">
+      <div class="section-head">
+        <div class="section-kicker">Results — anonymized but honest</div>
+        <h2>The numbers, after ~12 months.</h2>
+        <p>Real magnitudes observed on real workflows. Specifics are softened to remove identifying signal — never to inflate.</p>
+      </div>
+
+      <div class="metrics" id="metrics"></div>
+
+      <div class="callout" style="margin-top:22px">
+        <b>The headline win:</b> a ~30× reduction in active engineer time per test-pipeline run, which runs weekly —
+        roughly <b>700 engineer-hours reclaimed per year</b> on that one workflow alone.
+      </div>
+
+      <div class="timesplit">
+        <h4>Where the year actually went</h4>
+        <p>The "fun" part — prompts — was 5%. The unglamorous infrastructure was 95%. That gap is the opportunity.</p>
+        <div id="timesplit-bars"></div>
+      </div>
+
+      <div class="section-head" style="margin-top:48px;margin-bottom:24px">
+        <h2 style="font-size:24px">What surprised me</h2>
+      </div>
+      <div class="surprises" id="surprises"></div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <p><strong style="color:var(--text)">Agent System Engineering — A Portfolio</strong></p>
+          <p>No service names, endpoints, customer data, or credentials. What remains is the methodology and the patterns — the parts that transfer.</p>
+          <p>Framework-agnostic: the ideas apply to LangGraph, Dify, custom frameworks, or rolling your own.</p>
+        </div>
+        <div>
+          <p class="lic">CC BY 4.0 — attribute and reuse freely.</p>
+          <p class="lic">© <span id="year">2026</span> · Built as a living document.</p>
+          <p><a href="https://github.com/zhenyuwen1993-source/job_showcase" target="_blank" rel="noopener">View the full source on GitHub ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mermaid (optional; site degrades gracefully if it can't load) -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
